@@ -1,3 +1,5 @@
+//                       floyd算法及其基本操作代码
+//************************ Edited by 486desu *********************//
 #include<iostream>
 #define MAX 0x10000
 #define MAXSIZE 100
